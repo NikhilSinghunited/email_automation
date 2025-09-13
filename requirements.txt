@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+beautifulsoup4
+
+# Google / Gmail
+google-api-python-client
+google-auth
+google-auth-oauthlib
+
+# LangChain / LangGraph / Groq
+langchain
+langchain-community
+langgraph
+langchain-groq
+
+# Embeddings + FAISS
+sentence-transformers
+faiss-cpu
+
+# Pydantic v2 is fine; FastAPI pulls it in. Keeping explicit helps older envs.
+pydantic

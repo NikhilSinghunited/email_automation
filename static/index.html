@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Agent Inbox</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="sidebar">
+      <div class="header">
+        <button class="btn" id="btn-trigger">Run Agent Once</button>
+        <button class="btn" id="btn-rebuild">Rebuild FAISS</button>
+      </div>
+      <div class="section">
+        <input id="search" class="search" placeholder="Filter subject/sender..." />
+      </div>
+      <div id="inbox"></div>
+    </div>
+    <div class="main">
+      <div class="header">
+        <div id="status"></div>
+      </div>
+      <div class="section" id="details">
+        <div class="small">Select a message on the left to view details</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
